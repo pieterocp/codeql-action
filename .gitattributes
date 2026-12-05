@@ -1,9 +1,30 @@
 lib/*.js linguist-generated=true
 .github/workflows/__* linguist-generated=true
 
-# Exclude development-only files from release archives (git archive / GitHub tarballs)
+# Exclude development-only files from release archives (git archive / GitHub tarballs).
+# Runtime needs only the action directories, lib/, python-setup/, and scripts/.
 /.github export-ignore
+/.vscode export-ignore
+/src export-ignore
 /tests export-ignore
+/pr-checks export-ignore
+/queries export-ignore
+/unreleased-change-notes export-ignore
+/build.mjs export-ignore
+/ava.config.mjs export-ignore
+/ava.setup.mjs export-ignore
+/eslint.config.mjs export-ignore
+/tsconfig.json export-ignore
+/justfile export-ignore
+/package.json export-ignore
+/package-lock.json export-ignore
+/CODEOWNERS export-ignore
+/CONTRIBUTING.md export-ignore
+/.editorconfig export-ignore
+/.git-blame-ignore-revs export-ignore
+/.gitignore export-ignore
+/.npmrc export-ignore
+/.pre-commit-config.yaml export-ignore
 
 # Reduce incidence of needless merge conflicts on CHANGELOG.md
 # The man page at
