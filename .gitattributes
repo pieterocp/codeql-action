@@ -9,6 +9,7 @@ lib/*.js linguist-generated=true
 /tests export-ignore
 /pr-checks export-ignore
 /queries export-ignore
+/scripts export-ignore
 /unreleased-change-notes export-ignore
 /build.mjs export-ignore
 /ava.config.mjs export-ignore
